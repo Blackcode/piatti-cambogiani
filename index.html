@@ -26,11 +26,7 @@ header{background:var(--ink);color:#fff;padding-block:56px 48px}
 h1{margin:0;font-size:clamp(2.75rem,10vw,5.5rem);line-height:.98;font-weight:800;letter-spacing:-.03em;text-wrap:balance}
 header p{margin:16px 0 0;max-width:36em;font-size:1.1875rem;color:#DCE4EF}
 .krama{height:24px;background-color:var(--red);background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.55) 0 12px,transparent 12px 24px),repeating-linear-gradient(0deg,rgba(255,255,255,.55) 0 12px,transparent 12px 24px)}
-.share{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border:2px solid var(--gold);border-radius:4px;background:var(--gold);color:var(--ink);font-family:inherit;font-size:1.0625rem;font-weight:600;line-height:1;text-decoration:none;cursor:pointer}
-.btn.alt{background:transparent;color:#fff;border-color:#fff}
-.btn:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
-header .btn:focus-visible{outline-color:#fff}
+a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
 .dish{display:grid;gap:20px;padding-block:40px;border-bottom:2px solid var(--line)}
 .dish figure{margin:0}
 .photo{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;background:var(--line);overflow:hidden}
@@ -45,16 +41,12 @@ h3{margin:20px 0 6px;font-size:1.0625rem;font-weight:800}
 .ing{margin:0;padding-left:1.1em;columns:2;column-gap:28px}
 .ing li{break-inside:avoid;padding-block:2px}
 .ing li::marker{color:var(--red)}
-.more{padding-block:48px 16px}
-.more .grid{display:grid;gap:32px;margin-top:24px}
-.more h3{margin:0;font-size:1.5rem;line-height:1.15}
-.more p{margin:6px 0 0}
+.tile{background:var(--ink);color:#fff;font:400 clamp(2rem,8vw,3.25rem)/1.7 'Noto Sans Khmer','Khmer Sangam MN',sans-serif;text-align:center;padding:16px}
 .note{padding-block:32px 48px}
 .note dt{font-weight:800}.note dd{margin:0 0 12px}
 .note p{max-width:44em;color:var(--muted)}
 @media (min-width:800px){
  .dish{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;padding-block:56px}
- .more .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 </style>
 </head>
@@ -63,10 +55,6 @@ h3{margin:20px 0 6px;font-size:1.0625rem;font-weight:800}
 <div class="wrap">
 <h1>Piatti tipici cambogiani</h1>
 <p>Undici piatti della cucina khmer, con gli ingredienti principali e il nome in khmer da mostrare quando ordini.</p>
-<div class="share">
-<a class="btn" href="https://wa.me/?text=Piatti%20tipici%20cambogiani%3A%20https%3A%2F%2Fblackcode.github.io%2Fpiatti-cambogiani%2F">Condividi su WhatsApp</a>
-<button class="btn alt" type="button" id="copy">Copia il link</button>
-</div>
 </div>
 </header>
 <div class="krama" aria-hidden="true"></div>
@@ -89,6 +77,14 @@ h3{margin:20px 0 6px;font-size:1.0625rem;font-weight:800}
 <h3>Ingredienti</h3><ul class="ing"><li>Manzo</li><li>Aglio</li><li>Salsa di soia</li><li>Salsa d’ostriche</li><li>Zucchero</li><li>Pepe e lime</li><li>Lattuga, pomodoro, cipolla</li><li>Uovo</li><li>Riso</li></ul></div>
 </article>
 
+<article class="dish" id="kdam-chaa">
+<figure><div class="photo"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Kampot_pepper_crab.jpg?width=960" alt="Granchio saltato con grani di pepe verde e cipollotto"></div>
+<figcaption>Foto: <a href="https://commons.wikimedia.org/wiki/File:Kampot_pepper_crab.jpg">Black Palm</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></figcaption></figure>
+<div><h2>Kdam chaa</h2><p class="km" lang="km">ឆាក្តាមម្រេច</p>
+<p class="desc">Granchio saltato con pepe verde fresco, specialità di Kep e Kampot.</p>
+<h3>Ingredienti</h3><ul class="ing"><li>Granchio</li><li>Pepe verde di Kampot</li><li>Aglio</li><li>Cipollotto</li><li>Salsa di pesce</li><li>Salsa d’ostriche</li><li>Zucchero</li></ul></div>
+</article>
+
 <article class="dish" id="nom-banh-chok">
 <figure><div class="photo"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Num_Banh_Chok_(cropped).jpg?width=960" alt="Nom banh chok, spaghettini di riso con salsa ed erbe"></div>
 <figcaption>Foto: <a href="https://commons.wikimedia.org/wiki/File:Num_Banh_Chok_(cropped).jpg">Thomas Wanhoff</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></figcaption></figure>
@@ -105,12 +101,27 @@ h3{margin:20px 0 6px;font-size:1.0625rem;font-weight:800}
 <h3>Ingredienti</h3><ul class="ing"><li>Noodles di riso</li><li>Brodo di ossa di maiale</li><li>Maiale o manzo</li><li>Gamberi</li><li>Germogli di soia</li><li>Aglio fritto</li><li>Cipollotto</li><li>Lime</li></ul></div>
 </article>
 
+<article class="dish" id="bai-sach-chrouk">
+<figure><div class="photo tile" lang="km" aria-hidden="true">បាយសាច់ជ្រូក</div></figure>
+<div><h2>Bai sach chrouk</h2><p class="km" lang="km">បាយសាច់ជ្រូក</p>
+<p class="desc">Riso con fettine di maiale marinate e grigliate. È la colazione da strada più classica.</p>
+<h3>Ingredienti</h3><ul class="ing"><li>Riso</li><li>Maiale</li><li>Aglio</li><li>Latte di cocco</li><li>Zucchero di palma</li><li>Salsa di pesce</li><li>Verdure in agrodolce</li><li>Brodo di pollo a parte</li></ul></div>
+</article>
+
 <article class="dish" id="samlor-korko">
 <figure><div class="photo"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Samlor_Korko_Khmer_at_Peace_Cafe.jpg?width=960" alt="Samlor korko in versione vegana, con riso tostato al centro"></div>
-<figcaption>In foto una versione vegana. Foto: <a href="https://commons.wikimedia.org/wiki/File:Samlor_Korko_Khmer_at_Peace_Cafe.jpg">Mx. Granger, Wikimedia Commons (licenza alla fonte)</a></figcaption></figure>
+<figcaption>In foto una versione vegana. Foto: <a href="https://commons.wikimedia.org/wiki/File:Samlor_Korko_Khmer_at_Peace_Cafe.jpg">Mx. Granger</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></figcaption></figure>
 <div><h2>Samlor korko</h2><p class="km" lang="km">សម្លកកូរ</p>
 <p class="desc">Zuppa densa di verdure, pesce o carne e riso tostato. Cucina di casa.</p>
 <h3>Ingredienti</h3><ul class="ing"><li>Pesce o maiale</li><li>Zucca</li><li>Papaya verde</li><li>Banana acerba</li><li>Melanzane e fagiolini</li><li>Riso tostato macinato</li><li>Kroeung</li><li>Prahok</li></ul></div>
+</article>
+
+<article class="dish" id="samlor-machu">
+<figure><div class="photo"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Samlar_Machu_(7947801760).jpg?width=960" alt="Ciotola di samlor machu"></div>
+<figcaption>Foto: <a href="https://commons.wikimedia.org/wiki/File:Samlar_Machu_(7947801760).jpg">Sodanie Chea</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></figcaption></figure>
+<div><h2>Samlor machu</h2><p class="km" lang="km">សម្លម្ជូរ</p>
+<p class="desc">Zuppa acidula al tamarindo, con pesce o carne. Ne esistono molte varianti.</p>
+<h3>Ingredienti</h3><ul class="ing"><li>Pesce o carne</li><li>Tamarindo</li><li>Pomodoro</li><li>Ananas</li><li>Prahok o salsa di pesce</li><li>Zucchero</li><li>Erbe fresche</li></ul></div>
 </article>
 
 <article class="dish" id="prahok-ktis">
@@ -137,15 +148,6 @@ h3{margin:20px 0 6px;font-size:1.0625rem;font-weight:800}
 <h3>Ingredienti</h3><ul class="ing"><li>Tarantole</li><li>Aglio</li><li>Sale</li><li>Zucchero</li><li>Glutammato</li><li>Olio per friggere</li></ul></div>
 </article>
 
-<section class="more">
-<h2>Da provare anche</h2>
-<div class="grid">
-<div><h3>Bai sach chrouk</h3><p>Riso con maiale alla griglia, classico da strada al mattino.</p><p><strong>Ingredienti:</strong> riso, maiale, aglio, salsa di soia, latte di cocco, zucchero di palma, verdure in agrodolce.</p></div>
-<div><h3>Samlor machu</h3><p>Zuppa agrodolce, di solito con pesce.</p><p><strong>Ingredienti:</strong> pesce, tamarindo, pomodoro, ananas, salsa di pesce, zucchero, erbe fresche.</p></div>
-<div><h3>Kdam chaa</h3><p>Granchio saltato, specialità di Kep e Kampot.</p><p><strong>Ingredienti:</strong> granchio, pepe verde fresco di Kampot, aglio, salsa di pesce, salsa d’ostriche, zucchero.</p></div>
-</div>
-</section>
-
 <section class="note">
 <dl><dt>Kroeung</dt><dd>Pasta aromatica di citronella, galanga e curcuma.</dd><dt>Prahok</dt><dd>Pesce fermentato e salato, dal sapore molto intenso.</dd></dl>
 <p>Le ricette cambiano da zona a zona e da cuoco a cuoco. Se hai allergie, chiedi sempre: pesce, crostacei, arachidi e soia possono esserci anche quando non sono indicati qui.</p>
@@ -156,10 +158,6 @@ h3{margin:20px 0 6px;font-size:1.0625rem;font-weight:800}
 document.querySelectorAll('.photo img').forEach(function(i){
   function fail(){var a=document.createElement('a');a.href=i.closest('figure').querySelector('figcaption a').href;a.textContent='Vedi la foto su Wikimedia Commons';i.replaceWith(a)}
   if(i.complete&&i.src&&!i.naturalWidth&&i.loading!=='lazy')fail();else i.addEventListener('error',fail);
-});
-var b=document.getElementById('copy');
-b.addEventListener('click',function(){
-  navigator.clipboard.writeText('https://blackcode.github.io/piatti-cambogiani/').then(function(){b.textContent='Link copiato'},function(){b.textContent='Copia non riuscita'});
 });
 </script>
 </body>
