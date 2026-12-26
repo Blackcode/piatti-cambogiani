@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Piatti tipici cambogiani</title>
+<meta name="description" content="Undici piatti della cucina khmer, con foto e ingredienti.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Piatti tipici cambogiani">
+<meta property="og:description" content="Undici piatti della cucina khmer, con foto e ingredienti.">
+<meta property="og:url" content="https://blackcode.github.io/piatti-cambogiani/">
+<meta property="og:image" content="https://blackcode.github.io/piatti-cambogiani/img/anteprima.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=Noto+Sans+Khmer:wght@400&display=swap">
+<style>
+:root{--ink:#14213D;--ground:#F1F4F7;--red:#B3202C;--gold:#F2A93B;--muted:#46556E;--line:#C6D0DC}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);font:400 1.0625rem/1.5 'Bricolage Grotesque',system-ui,sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:20px}
+header{background:var(--ink);color:#fff;padding-block:56px 48px}
+h1{margin:0;font-size:clamp(2.75rem,10vw,5.5rem);line-height:.98;font-weight:800;letter-spacing:-.03em;text-wrap:balance}
+header p{margin:16px 0 0;max-width:36em;font-size:1.1875rem;color:#DCE4EF}
+.krama{height:24px;background-color:var(--red);background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.55) 0 12px,transparent 12px 24px),repeating-linear-gradient(0deg,rgba(255,255,255,.55) 0 12px,transparent 12px 24px)}
+.share{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border:2px solid var(--gold);border-radius:4px;background:var(--gold);color:var(--ink);font-family:inherit;font-size:1.0625rem;font-weight:600;line-height:1;text-decoration:none;cursor:pointer}
+.btn.alt{background:transparent;color:#fff;border-color:#fff}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+header .btn:focus-visible{outline-color:#fff}
+.dish{display:grid;gap:20px;padding-block:40px;border-bottom:2px solid var(--line)}
+.dish figure{margin:0}
+.photo{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;background:var(--line);overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.photo a{padding:16px;color:var(--ink)}
+figcaption{margin-top:8px;font-size:.8125rem;color:var(--muted)}
+figcaption a{color:inherit}
+h2{margin:0;font-size:clamp(2rem,6vw,2.75rem);line-height:1.05;font-weight:800;letter-spacing:-.02em}
+.km{margin:6px 0 0;font:400 1.25rem/1.7 'Noto Sans Khmer','Khmer Sangam MN',sans-serif;color:var(--red)}
+.desc{margin:10px 0 0;font-size:1.1875rem;max-width:34em}
+h3{margin:20px 0 6px;font-size:1.0625rem;font-weight:800}
+.ing{margin:0;padding-left:1.1em;columns:2;column-gap:28px}
+.ing li{break-inside:avoid;padding-block:2px}
+.ing li::marker{color:var(--red)}
+.more{padding-block:48px 16px}
+.more .grid{display:grid;gap:32px;margin-top:24px}
+.more h3{margin:0;font-size:1.5rem;line-height:1.15}
+.more p{margin:6px 0 0}
+.note{padding-block:32px 48px}
+.note dt{font-weight:800}.note dd{margin:0 0 12px}
+.note p{max-width:44em;color:var(--muted)}
+@media (min-width:800px){
+ .dish{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;padding-block:56px}
+ .more .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<h1>Piatti tipici cambogiani</h1>
+<p>Undici piatti della cucina khmer, con gli ingredienti principali e il nome in khmer da mostrare quando ordini.</p>
+<div class="share">
+<a class="btn" href="https://wa.me/?text=Piatti%20tipici%20cambogiani%3A%20https%3A%2F%2Fblackcode.github.io%2Fpiatti-cambogiani%2F">Condividi su WhatsApp</a>
+<button class="btn alt" type="button" id="copy">Copia il link</button>
+</div>
+</div>
+</header>
+<div class="krama" aria-hidden="true"></div>
+
+<main class="wrap">
+
+<article class="dish" id="amok">
+<figure><div class="photo"><img src="img/amok.jpg" width="1280" height="853" alt="Amok di pesce servito in un cestino di foglia di banano"></div>
+<figcaption>Foto: <a href="https://commons.wikimedia.org/wiki/File:2016_Phnom_Penh,_Amok_trey_(02).jpg">Marcin Konsek</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption></figure>
+<div><h2>Amok</h2><p class="km" lang="km">អាម៉ុកត្រី</p>
+<p class="desc">Pesce al curry e latte di cocco, cotto a vapore in foglia di banano. È il piatto simbolo del Paese.</p>
+<h3>Ingredienti</h3><ul class="ing"><li>Pesce bianco di fiume</li><li>Latte di cocco</li><li>Kroeung</li><li>Uovo</li><li>Salsa di pesce</li><li>Zucchero di palma</li><li>Foglia di banano</li></ul></div>
+</article>
+
+<article class="dish" id="lok-lak">
+<figure><div class="photo"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Beef_Lok_Lak.jpg?width=960" alt="Piatto di lok lak di manzo"></div>
+<figcaption>Foto: <a href="https://commons.wikimedia.org/wiki/File:Beef_Lok_Lak.jpg">James Antrobus</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></figcaption></figure>
+<div><h2>Lok lak</h2><p class="km" lang="km">ឡុកឡាក់</p>
+<p class="desc">Bocconcini di manzo saltati, da intingere in una salsa di lime e pepe.</p>
+<h3>Ingredienti</h3><ul class="ing"><li>Manzo</li><li>Aglio</li><li>Salsa di soia</li><li>Salsa d’ostriche</li><li>Zucchero</li><li>Pepe e lime</li><li>Lattuga, pomodoro, cipolla</li><li>Uovo</li><li>Riso</li></ul></div>
+</article>
+
+<article class="dish" id="nom-banh-chok">
+<figure><div class="photo"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Num_Banh_Chok_(cropped).jpg?width=960" alt="Nom banh chok, spaghettini di riso con salsa ed erbe"></div>
+<figcaption>Foto: <a href="https://commons.wikimedia.org/wiki/File:Num_Banh_Chok_(cropped).jpg">Thomas Wanhoff</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></figcaption></figure>
+<div><h2>Nom banh chok</h2><p class="km" lang="km">នំបញ្ចុក</p>
+<p class="desc">Spaghettini di riso con salsa verde di pesce ed erbe fresche. Si mangia soprattutto a colazione.</p>
+<h3>Ingredienti</h3><ul class="ing"><li>Noodles di riso</li><li>Pesce</li><li>Kroeung</li><li>Latte di cocco</li><li>Prahok</li><li>Cetriolo</li><li>Fiori di banana</li><li>Erbe fresche</li></ul></div>
+</article>
+
+<article class="dish" id="kuy-teav">
+<figure><div class="photo"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Kuyteav.jpg" alt="Ciotola di kuy teav, zuppa di noodles di riso"></div>
+<figcaption>Foto: <a href="https://commons.wikimedia.org/wiki/File:Kuyteav.jpg">Goomba King (Trilinguist)</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption></figure>
+<div><h2>Kuy teav</h2><p class="km" lang="km">គុយទាវ</p>
+<p class="desc">Zuppa di noodles di riso in brodo di maiale, servita al mattino in tutto il Paese.</p>
+<h3>Ingredienti</h3><ul class="ing"><li>Noodles di riso</li><li>Brodo di ossa di maiale</li><li>Maiale o manzo</li><li>Gamberi</li><li>Germogli di soia</li><li>Aglio fritto</li><li>Cipollotto</li><li>Lime</li></ul></div>
+</article>
+
+<article class="dish" id="samlor-korko">
+<figure><div class="photo"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Samlor_Korko_Khmer_at_Peace_Cafe.jpg?width=960" alt="Samlor korko in versione vegana, con riso tostato al centro"></div>
+<figcaption>In foto una versione vegana. Foto: <a href="https://commons.wikimedia.org/wiki/File:Samlor_Korko_Khmer_at_Peace_Cafe.jpg">Mx. Granger, Wikimedia Commons (licenza alla fonte)</a></figcaption></figure>
+<div><h2>Samlor korko</h2><p class="km" lang="km">សម្លកកូរ</p>
+<p class="desc">Zuppa densa di verdure, pesce o carne e riso tostato. Cucina di casa.</p>
+<h3>Ingredienti</h3><ul class="ing"><li>Pesce o maiale</li><li>Zucca</li><li>Papaya verde</li><li>Banana acerba</li><li>Melanzane e fagiolini</li><li>Riso tostato macinato</li><li>Kroeung</li><li>Prahok</li></ul></div>
+</article>
+
+<article class="dish" id="prahok-ktis">
+<figure><div class="photo"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Prahok_ktis.jpg?width=960" alt="Prahok ktis servito con verdure crude"></div>
+<figcaption>Foto: <a href="https://commons.wikimedia.org/wiki/File:Prahok_ktis.jpg">Thomas Wanhoff</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></figcaption></figure>
+<div><h2>Prahok ktis</h2><p class="km" lang="km">ប្រហុកខ្ទិះ</p>
+<p class="desc">Crema di pesce fermentato, maiale e cocco, da mangiare con verdure crude. Sapore molto forte.</p>
+<h3>Ingredienti</h3><ul class="ing"><li>Prahok</li><li>Maiale macinato</li><li>Latte di cocco</li><li>Kroeung</li><li>Peperoncino</li><li>Melanzanine</li><li>Zucchero di palma</li></ul></div>
+</article>
+
+<article class="dish" id="num-ansom-chek">
+<figure><div class="photo"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Num_ansom_chek_Khmer_Cambodian_dessert_rice_cake.jpg?width=960" alt="Num ansom chek, dolce di riso glutinoso e banana"></div>
+<figcaption>Foto: <a href="https://commons.wikimedia.org/wiki/File:Num_ansom_chek_Khmer_Cambodian_dessert_rice_cake.jpg">MoonsMoon</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption></figure>
+<div><h2>Num ansom chek</h2><p class="km" lang="km">នំអន្សមចេក</p>
+<p class="desc">Dolce di riso glutinoso e banana, avvolto in foglia di banano. Ne esiste anche una versione salata con maiale.</p>
+<h3>Ingredienti</h3><ul class="ing"><li>Riso glutinoso</li><li>Banana</li><li>Cocco</li><li>Fagioli neri</li><li>Sale</li></ul></div>
+</article>
+
+<article class="dish" id="a-ping">
+<figure><div class="photo"><img loading="lazy" src="img/a-ping.jpg" width="1280" height="960" alt="Vassoio di tarantole fritte in vendita per strada"></div>
+<figcaption>Foto: <a href="https://commons.wikimedia.org/wiki/File:Fried_tarantula_Cambodia.jpg">Thomas Schoch</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5/">CC BY-SA 2.5</a></figcaption></figure>
+<div><h2>A-ping</h2><p class="km" lang="km">អាពីង</p>
+<p class="desc">Tarantole fritte, specialità della città di Skuon.</p>
+<h3>Ingredienti</h3><ul class="ing"><li>Tarantole</li><li>Aglio</li><li>Sale</li><li>Zucchero</li><li>Glutammato</li><li>Olio per friggere</li></ul></div>
+</article>
+
+<section class="more">
+<h2>Da provare anche</h2>
+<div class="grid">
+<div><h3>Bai sach chrouk</h3><p>Riso con maiale alla griglia, classico da strada al mattino.</p><p><strong>Ingredienti:</strong> riso, maiale, aglio, salsa di soia, latte di cocco, zucchero di palma, verdure in agrodolce.</p></div>
+<div><h3>Samlor machu</h3><p>Zuppa agrodolce, di solito con pesce.</p><p><strong>Ingredienti:</strong> pesce, tamarindo, pomodoro, ananas, salsa di pesce, zucchero, erbe fresche.</p></div>
+<div><h3>Kdam chaa</h3><p>Granchio saltato, specialità di Kep e Kampot.</p><p><strong>Ingredienti:</strong> granchio, pepe verde fresco di Kampot, aglio, salsa di pesce, salsa d’ostriche, zucchero.</p></div>
+</div>
+</section>
+
+<section class="note">
+<dl><dt>Kroeung</dt><dd>Pasta aromatica di citronella, galanga e curcuma.</dd><dt>Prahok</dt><dd>Pesce fermentato e salato, dal sapore molto intenso.</dd></dl>
+<p>Le ricette cambiano da zona a zona e da cuoco a cuoco. Se hai allergie, chiedi sempre: pesce, crostacei, arachidi e soia possono esserci anche quando non sono indicati qui.</p>
+</section>
+</main>
+
+<script>
+document.querySelectorAll('.photo img').forEach(function(i){
+  function fail(){var a=document.createElement('a');a.href=i.closest('figure').querySelector('figcaption a').href;a.textContent='Vedi la foto su Wikimedia Commons';i.replaceWith(a)}
+  if(i.complete&&i.src&&!i.naturalWidth&&i.loading!=='lazy')fail();else i.addEventListener('error',fail);
+});
+var b=document.getElementById('copy');
+b.addEventListener('click',function(){
+  navigator.clipboard.writeText('https://blackcode.github.io/piatti-cambogiani/').then(function(){b.textContent='Link copiato'},function(){b.textContent='Copia non riuscita'});
+});
+</script>
+</body>
+</html>
